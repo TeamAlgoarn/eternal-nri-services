@@ -1,3 +1,5 @@
+import Image from "next/image";
+
 const serviceLinks = [
   "Educational Documentation",
   "Property Management Assistance",
@@ -21,7 +23,7 @@ export function Footer() {
     <footer className="footer" aria-label="Site footer">
       <div className="container footer-grid">
         <div className="footer-company">
-          <a className="footer-company-name" href="#home">Eternal NRI Service</a>
+          <a className="footer-logo-link" href="#home" aria-label="Eternal NRI Service — back to home"><span className="footer-logo-frame"><Image src="/ens-logo.jpeg" alt="Eternal NRI Services official logo" width={2600} height={1600} className="footer-logo-image" sizes="(max-width: 580px) 240px, 265px" /></span></a>
           <p className="footer-group">A Unit of Eternal Group of India</p>
           <p className="footer-description">Your trusted India-based support partner for comprehensive NRI services.</p>
           <strong className="footer-tagline">Your India, Our Responsibility.</strong>
