@@ -64,7 +64,7 @@ export function ContactSection() {
             <div className="contact-item"><span>Phone / WhatsApp</span><a href="tel:+916381391162">+91 6381391162</a></div>
             <div className="contact-item"><span>Email</span><a href="mailto:eternalnriservices@gmail.com">eternalnriservices@gmail.com</a></div>
             <div className="contact-item"><span>Website</span><a href="https://www.eternalnriservice.com/" target="_blank" rel="noopener noreferrer">www.eternalnriservice.com</a></div>
-            <div className="contact-item"><span>Head Office</span><strong>Bengaluru, Karnataka, India</strong><small>Detailed address to be confirmed.</small></div>
+            <div className="contact-item"><span>Head Office</span><strong>191, 2nd Floor, West of Chord Road, Service Road, Bengaluru, Karnataka 560086, India</strong></div>
             <div className="contact-buttons">
               <a className="button button-gold" href="https://wa.me/916381391162" target="_blank" rel="noopener noreferrer">Chat on WhatsApp ↗</a>
               <a className="contact-mail-link" href="mailto:eternalnriservices@gmail.com">Send an email ↗</a>
