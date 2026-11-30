@@ -21,6 +21,9 @@ const validEmail = (value: string) => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value);
 const message = (text: string, code: number) => NextResponse.json({ message: text }, { status: code });
 
 export async function POST(request: NextRequest) {
+  if (process.env.NEXT_PUBLIC_ENQUIRY_FORM_ENABLED !== "true") {
+    return message("Online enquiries are not yet enabled. Please contact us by WhatsApp or email.", 503);
+  }
   const origin = request.headers.get("origin");
   if (origin) {
     try {
