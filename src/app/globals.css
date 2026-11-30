@@ -227,3 +227,27 @@
 .footer-logo-frame{display:flex;align-items:center;justify-content:center;width:265px;height:118px;max-width:100%;overflow:hidden;background:#fff;border-radius:3px}
 .footer-logo-image{width:355px;height:355px;max-width:none;object-fit:contain;flex-shrink:0}
 @media(max-width:580px){.footer-logo-frame{width:240px;height:108px}.footer-logo-image{width:320px;height:320px}}
+
+/* Google Business Profile location integration */
+.google-business-section{margin-top:50px;text-align:left}
+.google-business-heading{display:flex;justify-content:space-between;align-items:end;gap:25px;margin-bottom:22px}
+.google-business-heading .eyebrow{margin-bottom:12px}
+.google-business-heading h3{font:400 clamp(29px,3.2vw,43px) Georgia,serif;color:var(--navy);margin:0 0 10px}
+.google-business-heading p{font-size:14px;color:var(--muted);line-height:1.7;margin:0}
+.google-business-profile-link{border-bottom:1px solid #ae8953;color:#8e6834;font-size:13px;font-weight:700;padding-bottom:8px;white-space:nowrap}
+.google-business-grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);background:#fff;border:1px solid #e6e4df;min-height:300px}
+.google-business-map{width:100%;min-height:300px;border:0}
+.google-business-map-fallback{min-height:300px;background:linear-gradient(135deg,#e7efef,#f7f4ed);display:flex;align-items:center;justify-content:center;flex-direction:column;text-align:center;padding:30px}
+.google-map-icon{font-size:52px;color:#b18d58;line-height:1}
+.google-business-map-fallback strong{font-size:18px;color:#10243a;margin-top:6px}
+.google-business-map-fallback p{font-size:13px;line-height:1.65;color:#536374;max-width:330px}
+.google-business-map-fallback a{color:#735424;font-weight:700;font-size:13px;text-decoration:underline;text-underline-offset:5px}
+.google-business-info{padding:34px 36px;display:flex;flex-direction:column;align-items:flex-start}
+.google-business-category{font-size:10px;letter-spacing:.14em;font-weight:700;color:#a17d46}
+.google-business-info h4{font:400 29px Georgia,serif;color:#10243a;margin:16px 0 9px}
+.google-business-info>p{font-size:14px;color:#536374;line-height:1.8;margin:0}
+.google-business-actions{display:flex;flex-direction:column;align-items:flex-start;gap:17px;margin:24px 0 15px}
+.google-business-review-link{font-size:13px;font-weight:700;color:#84612e;text-decoration:underline;text-underline-offset:5px}
+.google-business-info .google-business-note{font-size:11px;line-height:1.55;color:#718093;margin-top:auto}
+@media(max-width:860px){.google-business-grid{grid-template-columns:1fr}.google-business-map,.google-business-map-fallback{min-height:320px}.google-business-heading{align-items:flex-start;flex-direction:column}}
+@media(max-width:580px){.google-business-info{padding:27px 22px}.google-business-section{margin-top:35px}.google-business-map,.google-business-map-fallback{min-height:250px}}

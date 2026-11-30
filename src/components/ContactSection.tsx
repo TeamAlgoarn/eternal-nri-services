@@ -1,6 +1,7 @@
 "use client";
 
 import { useState, type FormEvent } from "react";
+import { BusinessLocation } from "@/components/BusinessLocation";
 
 const serviceOptions = [
   "Educational Documentation",
@@ -96,6 +97,7 @@ export function ContactSection() {
             </form>}
           </div>
         </div>
+        <BusinessLocation />
       </div>
     </section>
   );
