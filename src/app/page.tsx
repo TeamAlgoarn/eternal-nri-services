@@ -1,4 +1,5 @@
 import { Header } from "@/components/Header";
+import { Footer } from "@/components/Footer";
 import { ContactSection } from "@/components/ContactSection";
 import { Globe } from "@/components/Globe";
 import { Icon } from "@/components/Icons";
@@ -50,6 +51,6 @@ export default function Home() {
 
       <ContactSection />
     </main>
-    <footer className="footer"><div className="container footer-inner"><div className="footer-brand"><strong>ETERNAL NRI SERVICES</strong><span>Bridging worlds, serving NRIs</span></div><span>{site.unit}</span><a href="#home" className="back-top">Back to top ↑</a></div><div className="container footer-bottom"><span>© 2026 Eternal NRI Services. All rights reserved.</span><span>Made to keep you close to home.</span></div></footer>
+    <Footer />
   </>;
 }
