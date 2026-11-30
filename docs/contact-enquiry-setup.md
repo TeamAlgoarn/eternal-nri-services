@@ -20,3 +20,9 @@ Without the values, the API returns a clear 503 response and the page directs th
 7. Approve a privacy notice/retention policy for collected personal data.
 
 Do not merge or deploy without validation. The published phone, email, website, and office address were confirmed by the client.
+
+## Temporary production release with form disabled
+
+The Contact Us and Footer can be published before the live email integration by leaving `NEXT_PUBLIC_ENQUIRY_FORM_ENABLED` **unset** (default: disabled). In this mode the website shows working direct email and WhatsApp links and an explicit notice rather than an unusable form. The API also returns 503 while disabled.
+
+When the client is ready to enable it, first configure the three mail environment variables above, validate delivery, install production spam protection, approve privacy wording, and only then set `NEXT_PUBLIC_ENQUIRY_FORM_ENABLED=true` and redeploy.
