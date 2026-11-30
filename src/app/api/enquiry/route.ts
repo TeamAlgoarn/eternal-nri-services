@@ -29,19 +29,23 @@ export async function POST(request: NextRequest) {
       return message("Invalid request origin.", 403);
     }
   }
+  if (!request.headers.get("content-type")?.toLowerCase().includes("application/json")) return message("Use JSON to submit an enquiry.", 415);
   const size = Number(request.headers.get("content-length"));
   if (Number.isFinite(size) && size > 12_000) return message("Enquiry is too large.", 413);
 
   let data: Record<string, unknown>;
   try {
-    data = await request.json();
+    // Limit request size even when clients omit Content-Length.
+    const body = await request.text();
+    if (body.length > 12_000) return message("Enquiry is too large.", 413);
+    data = JSON.parse(body);
     if (!data || typeof data !== "object" || Array.isArray(data)) return message("Invalid enquiry.", 400);
   } catch {
     return message("Invalid enquiry.", 400);
   }
 
   // Honeypot: avoid creating an external email for automated form spam.
-  if (data.websiteUrl) return NextResponse.json({ message: "Thank you for your enquiry." });
+  if (typeof data.websiteUrl === "string" && data.websiteUrl.trim()) return NextResponse.json({ message: "Thank you for your enquiry." });
 
   const fullName=read(data.fullName,120), email=read(data.email,254), country=read(data.country,100);
   const phone=read(data.phone,30), service=read(data.service,100), details=read(data.message,3000);
