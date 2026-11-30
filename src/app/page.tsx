@@ -1,4 +1,6 @@
 import { Header } from "@/components/Header";
+import { Footer } from "@/components/Footer";
+import { ContactSection } from "@/components/ContactSection";
 import { Globe } from "@/components/Globe";
 import { Icon } from "@/components/Icons";
 import { reasons, services, site } from "@/lib/site";
@@ -47,8 +49,8 @@ export default function Home() {
         <div className="reasons-list">{reasons.map((reason, index) => <div key={reason} className="reason-row"><span className="reason-number">0{index + 1}</span><strong>{reason}</strong><span className="reason-check"><Icon name="check" size={19}/></span></div>)}</div>
       </div></section>
 
-      <section id="contact" className="section contact-section"><div className="container contact-content"><div className="eyebrow">04 / LET'S CONNECT</div><h2>Stay Connected to India,<br/><span className="serif-accent">Wherever You Are.</span></h2><p>Let us help you manage your needs in India with greater convenience and peace of mind.</p><div className="contact-status">Contact information will be added once confirmed by our team.</div><span className="contact-note">Your trusted partner in India, wherever you are.</span></div></section>
+      <ContactSection />
     </main>
-    <footer className="footer"><div className="container footer-inner"><div className="footer-brand"><strong>ETERNAL NRI SERVICES</strong><span>Bridging worlds, serving NRIs</span></div><span>{site.unit}</span><a href="#home" className="back-top">Back to top ↑</a></div><div className="container footer-bottom"><span>© 2026 Eternal NRI Services. All rights reserved.</span><span>Made to keep you close to home.</span></div></footer>
+    <Footer />
   </>;
 }
