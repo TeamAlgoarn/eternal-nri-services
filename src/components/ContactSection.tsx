@@ -15,6 +15,8 @@ const serviceOptions = [
 ];
 const contactMethods = ["WhatsApp", "Email", "Phone"] as const;
 type FormState = "idle" | "sending" | "success" | "error";
+// Disabled by default until email delivery and spam protection are configured.
+const enquiryEnabled = process.env.NEXT_PUBLIC_ENQUIRY_FORM_ENABLED === "true";
 
 export function ContactSection() {
   const [status, setStatus] = useState<FormState>("idle");
@@ -75,7 +77,8 @@ export function ContactSection() {
             <div className="eyebrow">TELL US HOW WE CAN HELP</div>
             <h3>Send us your enquiry.</h3>
             <p>Share a few details and our team will get in touch.</p>
-            <form key={resetKey} onSubmit={handleSubmit} className="enquiry-form">
+            {!enquiryEnabled && <div role="status" className="form-feedback form-error">Our online enquiry form is being prepared. In the meantime, please contact us directly by <a href="mailto:eternalnriservices@gmail.com">email</a> or <a href="https://wa.me/916381391162" target="_blank" rel="noopener noreferrer">WhatsApp</a>.</div>}
+            {enquiryEnabled && <form key={resetKey} onSubmit={handleSubmit} className="enquiry-form">
               <div className="form-grid">
                 <label>Full Name <span aria-hidden="true">*</span><input name="fullName" autoComplete="name" maxLength={120} placeholder="Your full name" required /></label>
                 <label>Email Address <span aria-hidden="true">*</span><input type="email" name="email" autoComplete="email" maxLength={254} placeholder="you@example.com" required /></label>
@@ -90,7 +93,7 @@ export function ContactSection() {
               <p className="contact-privacy">We will use your details to respond to this enquiry. Please do not include passwords, bank details or sensitive identity documents.</p>
               <button className="button enquiry-submit" type="submit" disabled={status === "sending"}>{status === "sending" ? "Submitting..." : "Submit Your Enquiry"} <span aria-hidden="true">↗</span></button>
               {feedback && <p role="status" aria-live="polite" className={status==="success"?"form-feedback form-success":"form-feedback form-error"}>{feedback}</p>}
-            </form>
+            </form>}
           </div>
         </div>
       </div>
