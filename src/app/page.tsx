@@ -47,7 +47,7 @@ export default function Home() {
           </div>
           <div className="welcome-content-grid">
             <div className="welcome-art-panel">
-              <Image src="/nri-family-connection.svg" width={780} height={610} className="welcome-family-art" alt="Illustration of an Indian family abroad connected to services in India through an international network and city skyline" />
+              <Image src="/ens-welcome-family.avif" width={1279} height={720} className="welcome-family-art" alt="Indian family abroad connecting with services in Bengaluru, India, with a globe showing international connections" />
               <div className="welcome-art-note"><span className="welcome-art-pulse" aria-hidden="true" /> India-based support, wherever life takes you.</div>
             </div>
             <div className="welcome-visual-services">
