@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { ContactSection } from "@/components/ContactSection";
@@ -9,20 +10,73 @@ export default function Home() {
   return <>
     <Header />
     <main>
-      <section id="home" className="hero">
-        <div className="hero-sheen" aria-hidden="true"/>
+      <section id="home" className="hero hero-refresh">
+        <div className="hero-sheen" aria-hidden="true" />
         <div className="container hero-layout">
           <div className="hero-content">
-            <div className="eyebrow eyebrow-light"><span className="eyebrow-line"/> BRIDGING WORLDS, SERVING NRIs</div>
-            <h1>Your India,<br/><em>Our Responsibility.</em></h1>
-            <p className="hero-subhead">Complete NRI Services, <strong>Made Simple.</strong></p>
-            <p className="hero-description">Living abroad shouldn&apos;t make managing your responsibilities in India difficult. We bring support, guidance and peace of mind closer to you — wherever you call home.</p>
-            <div className="hero-actions"><a className="button button-gold" href="#services">Explore our services <Icon name="arrow" size={18}/></a><a className="hero-secondary" href="#about">Get to know us <span aria-hidden="true">↗</span></a></div>
-            <div className="hero-proof"><span className="proof-symbol">✧</span> A Unit of Eternal Group of India</div>
+            <div className="eyebrow eyebrow-light"><span className="eyebrow-line" /> YOUR TRUSTED INDIA-BASED SUPPORT PARTNER</div>
+            <h1>Your India,<br /><em>Our Responsibility.</em></h1>
+            <p className="hero-subhead">Comprehensive India-Based Support for <strong>Non-Resident Indians Across the World.</strong></p>
+            <p className="hero-description">From educational documents and property assistance to banking, loans, tax, shopping and global shipping — your needs in India, coordinated through one trusted partner.</p>
+            <div className="hero-actions">
+              <a className="button button-gold" href="#services">Explore Our Services <Icon name="arrow" size={18} /></a>
+              <a className="hero-secondary hero-contact-link" href="#contact">Contact Us <span aria-hidden="true">↗</span></a>
+              <a className="hero-talk-link" href="https://wa.me/916381391162" target="_blank" rel="noopener noreferrer">Talk to Our Team <span aria-hidden="true">↗</span></a>
+            </div>
+            <div className="hero-proof hero-proof-refresh">
+              <div className="hero-proof-item"><span className="hero-proof-number">16+ years</span><span>Experience in customer service and documentation support</span></div>
+              <span className="hero-proof-divider" aria-hidden="true" />
+              <div className="hero-proof-item"><span className="hero-proof-number">One contact</span><span>Multiple India-based services, coordinated for you</span></div>
+            </div>
           </div>
-          <div className="hero-art" aria-hidden="true">
+          <div className="hero-art">
             <div className="ens-globe-visual"><Globe /></div>
-            <div className="art-caption"><span>CONNECTED TO HOME</span><strong>Wherever life takes you.</strong></div>
+            <div className="art-caption"><span>FROM BENGALURU TO THE WORLD</span><strong>Connected to home, wherever you live.</strong></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="welcome" className="section welcome-section">
+        <div className="container">
+          <div className="welcome-section-heading">
+            <div>
+              <div className="eyebrow">WELCOME TO ETERNAL NRI SERVICE</div>
+              <h2>One Platform. Multiple Services.<br /><span className="serif-accent">Complete Support from India.</span></h2>
+            </div>
+            <p>Managing life in India from abroad can be complicated. We make it easier by bringing the right coordination, guidance and support together.</p>
+          </div>
+          <div className="welcome-content-grid">
+            <div className="welcome-art-panel">
+              <Image src="/nri-family-connection.svg" width={780} height={610} className="welcome-family-art" alt="Illustration of an Indian family abroad connected to services in India through an international network and city skyline" />
+              <div className="welcome-art-note"><span className="welcome-art-pulse" aria-hidden="true" /> India-based support, wherever life takes you.</div>
+            </div>
+            <div className="welcome-visual-services">
+              <a href="#services" className="welcome-visual-card">
+                <span className="welcome-card-icon"><Icon name="graduation" size={32} /></span>
+                <span className="welcome-card-copy"><strong>Education &amp; Documentation</strong><small>Transcripts, certificates and university coordination.</small></span>
+                <span className="welcome-card-arrow" aria-hidden="true">↗</span>
+              </a>
+              <a href="#services" className="welcome-visual-card">
+                <span className="welcome-card-icon"><Icon name="home" size={32} /></span>
+                <span className="welcome-card-copy"><strong>Property &amp; Local Assistance</strong><small>Property matters, maintenance and trusted local help.</small></span>
+                <span className="welcome-card-arrow" aria-hidden="true">↗</span>
+              </a>
+              <a href="#services" className="welcome-visual-card">
+                <span className="welcome-card-icon"><Icon name="bank" size={32} /></span>
+                <span className="welcome-card-copy"><strong>Banking, Loans &amp; Tax</strong><small>Documentation and coordination with relevant professionals.</small></span>
+                <span className="welcome-card-arrow" aria-hidden="true">↗</span>
+              </a>
+              <a href="#services" className="welcome-visual-card">
+                <span className="welcome-card-icon"><Icon name="package" size={32} /></span>
+                <span className="welcome-card-copy"><strong>Shopping &amp; Global Shipping</strong><small>Personal shopping, packing and international dispatch.</small></span>
+                <span className="welcome-card-arrow" aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </div>
+          <div className="welcome-closing">
+            <span className="welcome-closing-mark" aria-hidden="true">✧</span>
+            <p><strong>Your distance should never become a barrier.</strong> Whether you're in the USA, UK, Canada, Australia, UAE or elsewhere, we help you stay connected with what matters in India.</p>
+            <a href="#contact">How can we help you? <Icon name="arrow" size={18} /></a>
           </div>
         </div>
       </section>
