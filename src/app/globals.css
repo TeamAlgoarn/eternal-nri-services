@@ -355,3 +355,129 @@
 /* Display the client-selected family image in full without cropping its subjects. */
 .welcome-art-panel{display:flex;align-items:center;justify-content:center;background:#f5f6f5}
 .welcome-art-panel .welcome-family-art{display:block;width:100%;height:auto;max-height:none;min-height:0;object-fit:contain}
+
+
+/* ==========================================
+   ENS restrained motion system (December 2026)
+   - Hero entrance, on-scroll reveals and micro-interactions
+   - Only opacity/transform are animated for scroll entrances
+   - Always respect reduced-motion preferences
+   ========================================== */
+@media (prefers-reduced-motion: no-preference) {
+  @keyframes ens-hero-appear {
+    from { opacity: 0; transform: translate3d(0, 18px, 0); }
+    to { opacity: 1; transform: translate3d(0, 0, 0); }
+  }
+  @keyframes ens-globe-appear {
+    from { opacity: 0; transform: translate3d(0, 14px, 0) scale(.98); }
+    to { opacity: 1; transform: translate3d(0, 0, 0) scale(1); }
+  }
+  @keyframes ens-shimmer {
+    from { opacity: .45; }
+    to { opacity: .95; }
+  }
+  @keyframes ens-friendly-pulse {
+    0%, 100% { box-shadow: 0 0 0 4px rgba(139, 215, 189, .10); }
+    50% { box-shadow: 0 0 0 10px rgba(139, 215, 189, .02); }
+  }
+
+  /* Short sequential hero entrance. The existing globe renders independently. */
+  .hero-refresh .hero-content > .eyebrow {
+    animation: ens-hero-appear .68s cubic-bezier(.2, .65, .25, 1) both;
+  }
+  .hero-refresh .hero-content > h1 {
+    animation: ens-hero-appear .8s .1s cubic-bezier(.2, .65, .25, 1) both;
+  }
+  .hero-refresh .hero-content > .hero-subhead {
+    animation: ens-hero-appear .8s .18s cubic-bezier(.2, .65, .25, 1) both;
+  }
+  .hero-refresh .hero-content > .hero-description {
+    animation: ens-hero-appear .8s .25s cubic-bezier(.2, .65, .25, 1) both;
+  }
+  .hero-refresh .hero-content > .hero-actions {
+    animation: ens-hero-appear .8s .33s cubic-bezier(.2, .65, .25, 1) both;
+  }
+  .hero-refresh .hero-content > .hero-proof-refresh {
+    animation: ens-hero-appear .8s .41s cubic-bezier(.2, .65, .25, 1) both;
+  }
+  .hero-refresh .hero-art {
+    animation: ens-globe-appear 1s .12s cubic-bezier(.2, .65, .25, 1) both;
+  }
+  .hero-refresh .hero-sheen {
+    animation: ens-shimmer 16s ease-in-out infinite alternate;
+  }
+
+  /* Offscreen elements only: added by MotionEnhancements after mount. */
+  .ens-reveal {
+    transition: opacity .67s cubic-bezier(.19, .65, .3, 1),
+                transform .67s cubic-bezier(.19, .65, .3, 1),
+                border-color .22s ease,
+                box-shadow .22s ease;
+  }
+  .ens-reveal-pending {
+    opacity: 0;
+    transform: translate3d(0, 22px, 0);
+  }
+  .welcome-visual-card:nth-child(2).ens-reveal,
+  .service-card:nth-child(3n + 2).ens-reveal {
+    transition-delay: .07s, .07s, 0s, 0s;
+  }
+  .welcome-visual-card:nth-child(3).ens-reveal,
+  .service-card:nth-child(3n).ens-reveal {
+    transition-delay: .14s, .14s, 0s, 0s;
+  }
+  .welcome-visual-card:nth-child(4).ens-reveal {
+    transition-delay: .21s, .21s, 0s, 0s;
+  }
+
+  /* Calm, purposeful hover feedback without resizing the client's image. */
+  .welcome-card-icon,
+  .service-icon,
+  .reason-check,
+  .welcome-card-arrow {
+    transition: transform .25s ease, background-color .25s ease;
+  }
+  .welcome-visual-card:hover .welcome-card-icon {
+    transform: translate3d(0, -3px, 0) rotate(-3deg);
+  }
+  .welcome-visual-card:hover .welcome-card-arrow {
+    transform: translate3d(3px, -3px, 0);
+  }
+  .service-card:hover .service-icon {
+    transform: translate3d(0, -3px, 0) scale(1.04);
+  }
+  .reason-row:hover .reason-check {
+    transform: scale(1.12);
+  }
+  .hero-actions a svg,
+  .text-link svg,
+  .welcome-closing a svg {
+    transition: transform .25s ease;
+  }
+  .hero-actions a:hover svg,
+  .text-link:hover svg,
+  .welcome-closing a:hover svg {
+    transform: translateX(4px);
+  }
+  .welcome-art-pulse {
+    animation: ens-friendly-pulse 3.6s ease-in-out infinite;
+  }
+}
+
+/* Safety net when motion preferences change while the page is open. */
+@media (prefers-reduced-motion: reduce) {
+  .ens-reveal,
+  .ens-reveal-pending {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+    animation: none !important;
+  }
+  .hero-refresh .hero-content > *,
+  .hero-refresh .hero-art,
+  .hero-refresh .hero-sheen,
+  .welcome-art-pulse {
+    animation: none !important;
+    transition: none !important;
+  }
+}
