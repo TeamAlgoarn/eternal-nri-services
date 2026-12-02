@@ -1,5 +1,6 @@
 import Image from "next/image";
 import { Header } from "@/components/Header";
+import { MotionEnhancements } from "@/components/MotionEnhancements";
 import { Footer } from "@/components/Footer";
 import { ContactSection } from "@/components/ContactSection";
 import { Globe } from "@/components/Globe";
@@ -8,6 +9,7 @@ import { reasons, services, site } from "@/lib/site";
 
 export default function Home() {
   return <>
+    <MotionEnhancements />
     <Header />
     <main>
       <section id="home" className="hero hero-refresh">
