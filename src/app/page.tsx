@@ -23,7 +23,7 @@ export default function Home() {
             <div className="hero-actions">
               <a className="button button-gold" href="#services">Explore Our Services <Icon name="arrow" size={18} /></a>
               <a className="hero-secondary hero-contact-link" href="#contact">Contact Us <span aria-hidden="true">↗</span></a>
-              <a className="hero-talk-link" href="https://wa.me/916381391162" target="_blank" rel="noopener noreferrer">Talk to Our Team <span aria-hidden="true">↗</span></a>
+              <a className="hero-talk-link" href="https://wa.me/916381391163" target="_blank" rel="noopener noreferrer">Talk to Our Team <span aria-hidden="true">↗</span></a>
             </div>
             <div className="hero-proof hero-proof-refresh">
               <div className="hero-proof-item"><span className="hero-proof-number">16+ years</span><span>Experience in customer service and documentation support</span></div>
