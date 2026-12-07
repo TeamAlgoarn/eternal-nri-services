@@ -6,12 +6,12 @@ Configure these **server-only** environment variables in the hosting platform (n
 
 - `RESEND_API_KEY`: Resend API key
 - `ENQUIRY_FROM_EMAIL`: Verified sending address for the approved domain (e.g. `enquiries@verified-domain.example`)
-- `ENQUIRY_TO_EMAIL`: The client's confirmed recipient mailbox
+- `ENQUIRY_TO_EMAIL`: Set to the client's confirmed recipient mailbox, `Eternal.nriservices@gmail.com`, when email delivery is activated
 
 Without the values, the API returns a clear 503 response and the page directs the customer to email/WhatsApp instead of silently losing submissions. Sending is not enabled by merging this PR alone.
 
 ## Production acceptance
-1. Confirmed telephone / WhatsApp: +91 6381391162.
+1. Confirmed telephone / WhatsApp: +91 6381391163.
 2. Confirmed office address: 191, 2nd Floor, West of Chord Road, Service Road, Bengaluru, Karnataka 560086, India.
 3. Configure Resend verified domain and the three environment variables.
 4. Test a valid enquiry end-to-end and verify receipt in the actual inbox. Validate error behaviour when email delivery fails.

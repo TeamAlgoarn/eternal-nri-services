@@ -43,11 +43,11 @@ export function Footer() {
         </nav>
         <div className="footer-column footer-contact">
           <h2>Contact</h2>
-          <div className="footer-contact-item"><span>Phone / WhatsApp</span><a href="tel:+916381391162">+91 6381391162</a></div>
-          <div className="footer-contact-item"><span>Email</span><a href="mailto:eternalnriservices@gmail.com">eternalnriservices@gmail.com</a></div>
+          <div className="footer-contact-item"><span>Phone / WhatsApp</span><a href="tel:+916381391163">+91 6381391163</a></div>
+          <div className="footer-contact-item"><span>Email</span><a href="mailto:Eternal.nriservices@gmail.com">Eternal.nriservices@gmail.com</a></div>
           <div className="footer-contact-item"><span>Website</span><a href="https://www.eternalnriservice.com/" target="_blank" rel="noopener noreferrer">www.eternalnriservice.com</a></div>
           <div className="footer-contact-item"><span>Head Office</span><address>191, 2nd Floor, West of Chord Road, Service Road, Bengaluru, Karnataka 560086, India</address></div>
-          <a className="footer-whatsapp" href="https://wa.me/916381391162" target="_blank" rel="noopener noreferrer">Connect on WhatsApp ↗</a>
+          <a className="footer-whatsapp" href="https://wa.me/916381391163" target="_blank" rel="noopener noreferrer">Connect on WhatsApp ↗</a>
         </div>
       </div>
       <div className="container footer-bottom footer-bottom-enhanced">

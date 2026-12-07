@@ -64,13 +64,13 @@ export function ContactSection() {
             <h3>Eternal NRI Service</h3>
             <p className="contact-unit">A Unit of Eternal Group of India</p>
             <p>Wherever you live, our team is here to help you coordinate important requirements back home.</p>
-            <div className="contact-item"><span>Phone / WhatsApp</span><a href="tel:+916381391162">+91 6381391162</a></div>
-            <div className="contact-item"><span>Email</span><a href="mailto:eternalnriservices@gmail.com">eternalnriservices@gmail.com</a></div>
+            <div className="contact-item"><span>Phone / WhatsApp</span><a href="tel:+916381391163">+91 6381391163</a></div>
+            <div className="contact-item"><span>Email</span><a href="mailto:Eternal.nriservices@gmail.com">Eternal.nriservices@gmail.com</a></div>
             <div className="contact-item"><span>Website</span><a href="https://www.eternalnriservice.com/" target="_blank" rel="noopener noreferrer">www.eternalnriservice.com</a></div>
             <div className="contact-item"><span>Head Office</span><strong>191, 2nd Floor, West of Chord Road, Service Road, Bengaluru, Karnataka 560086, India</strong></div>
             <div className="contact-buttons">
-              <a className="button button-gold" href="https://wa.me/916381391162" target="_blank" rel="noopener noreferrer">Chat on WhatsApp ↗</a>
-              <a className="contact-mail-link" href="mailto:eternalnriservices@gmail.com">Send an email ↗</a>
+              <a className="button button-gold" href="https://wa.me/916381391163" target="_blank" rel="noopener noreferrer">Chat on WhatsApp ↗</a>
+              <a className="contact-mail-link" href="mailto:Eternal.nriservices@gmail.com">Send an email ↗</a>
             </div>
             <div className="contact-globe-art" aria-hidden="true"><div className="contact-globe-ring"/><span>YOUR INDIA, OUR RESPONSIBILITY.</span></div>
           </aside>
@@ -78,7 +78,7 @@ export function ContactSection() {
             <div className="eyebrow">TELL US HOW WE CAN HELP</div>
             <h3>Send us your enquiry.</h3>
             <p>Share a few details and our team will get in touch.</p>
-            {!enquiryEnabled && <div role="status" className="form-feedback form-error">Our online enquiry form is being prepared. In the meantime, please contact us directly by <a href="mailto:eternalnriservices@gmail.com">email</a> or <a href="https://wa.me/916381391162" target="_blank" rel="noopener noreferrer">WhatsApp</a>.</div>}
+            {!enquiryEnabled && <div role="status" className="form-feedback form-error">Our online enquiry form is being prepared. In the meantime, please contact us directly by <a href="mailto:Eternal.nriservices@gmail.com">email</a> or <a href="https://wa.me/916381391163" target="_blank" rel="noopener noreferrer">WhatsApp</a>.</div>}
             {enquiryEnabled && <form key={resetKey} onSubmit={handleSubmit} className="enquiry-form">
               <div className="form-grid">
                 <label>Full Name <span aria-hidden="true">*</span><input name="fullName" autoComplete="name" maxLength={120} placeholder="Your full name" required /></label>
