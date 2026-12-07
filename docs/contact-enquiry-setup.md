@@ -6,7 +6,7 @@ Configure these **server-only** environment variables in the hosting platform (n
 
 - `RESEND_API_KEY`: Resend API key
 - `ENQUIRY_FROM_EMAIL`: Verified sending address for the approved domain (e.g. `enquiries@verified-domain.example`)
-- `ENQUIRY_TO_EMAIL`: The client's confirmed recipient mailbox
+- `ENQUIRY_TO_EMAIL`: Set to the client's confirmed recipient mailbox, `Eternal.nriservices@gmail.com`, when email delivery is activated
 
 Without the values, the API returns a clear 503 response and the page directs the customer to email/WhatsApp instead of silently losing submissions. Sending is not enabled by merging this PR alone.
 
