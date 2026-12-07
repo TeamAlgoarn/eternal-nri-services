@@ -11,7 +11,7 @@ Configure these **server-only** environment variables in the hosting platform (n
 Without the values, the API returns a clear 503 response and the page directs the customer to email/WhatsApp instead of silently losing submissions. Sending is not enabled by merging this PR alone.
 
 ## Production acceptance
-1. Confirmed telephone / WhatsApp: +91 6381391162.
+1. Confirmed telephone / WhatsApp: +91 6381391163.
 2. Confirmed office address: 191, 2nd Floor, West of Chord Road, Service Road, Bengaluru, Karnataka 560086, India.
 3. Configure Resend verified domain and the three environment variables.
 4. Test a valid enquiry end-to-end and verify receipt in the actual inbox. Validate error behaviour when email delivery fails.
