@@ -5,7 +5,7 @@ export const site = {
   unit: "A Unit of Eternal Group of India",
   headline: "Your India, Our Responsibility.",
   subheadline: "Complete NRI Services, Made Simple.",
-  domain: "https://eternalnriservices.com",
+  domain: "https://www.eternalnriservice.com",
 };
 
 export const services = [

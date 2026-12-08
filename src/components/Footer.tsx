@@ -11,11 +11,11 @@ const serviceLinks = [
   "Legal Documentation Assistance",
 ];
 const quickLinks = [
-  { label: "Home", href: "#home" },
-  { label: "About Us", href: "#about" },
-  { label: "Why Choose Us", href: "#why-us" },
-  { label: "Our Services", href: "#services" },
-  { label: "Contact Us", href: "#contact" },
+  { label: "Home", href: "/#home" },
+  { label: "About Us", href: "/about" },
+  { label: "Why Choose Us", href: "/#why-us" },
+  { label: "Our Services", href: "/#services" },
+  { label: "Contact Us", href: "/#contact" },
 ];
 
 export function Footer() {
@@ -23,14 +23,14 @@ export function Footer() {
     <footer className="footer" aria-label="Site footer">
       <div className="container footer-grid">
         <div className="footer-company">
-          <a className="footer-logo-link" href="#home" aria-label="Eternal NRI Service — back to home"><span className="footer-logo-frame"><Image src="/ens-logo.jpeg" alt="Eternal NRI Services official logo" width={2600} height={1600} className="footer-logo-image" sizes="(max-width: 580px) 240px, 265px" /></span></a>
+          <a className="footer-logo-link" href="/#home" aria-label="Eternal NRI Service — back to home"><span className="footer-logo-frame"><Image src="/ens-logo.jpeg" alt="Eternal NRI Services official logo" width={2600} height={1600} className="footer-logo-image" sizes="(max-width: 580px) 240px, 265px" /></span></a>
           <p className="footer-group">A Unit of Eternal Group of India</p>
           <p className="footer-description">Your trusted India-based support partner for comprehensive NRI services.</p>
           <strong className="footer-tagline">Your India, Our Responsibility.</strong>
         </div>
         <div className="footer-column">
           <h2>Our Services</h2>
-          <ul>{serviceLinks.map(label => <li key={label}><a href="#services">{label}</a></li>)}</ul>
+          <ul>{serviceLinks.map(label => <li key={label}><a href="/#services">{label}</a></li>)}</ul>
         </div>
         <nav className="footer-column" aria-label="Footer navigation">
           <h2>Quick Links</h2>
@@ -52,7 +52,7 @@ export function Footer() {
       </div>
       <div className="container footer-bottom footer-bottom-enhanced">
         <span>© {new Date().getFullYear()} Eternal NRI Service – A Unit of Eternal Group of India. All Rights Reserved.</span>
-        <a href="#home" className="back-top">Back to top ↑</a>
+        <a href="#top" className="back-top">Back to top ↑</a>
       </div>
     </footer>
   );
