@@ -6,10 +6,10 @@ import Image from "next/image";
 import { Icon } from "@/components/Icons";
 
 const navigation = [
-  { label: "Home", href: "#home" },
-  { label: "About Us", href: "#about" },
-  { label: "Our Services", href: "#services" },
-  { label: "Why Choose Us", href: "#why-us" },
+  { label: "Home", href: "/#home" },
+  { label: "About Us", href: "/about" },
+  { label: "Our Services", href: "/#services" },
+  { label: "Why Choose Us", href: "/#why-us" },
 ];
 
 export function Header() {
@@ -23,7 +23,7 @@ export function Header() {
 
         {/* Official Company Logo */}
         <a
-          href="#home"
+          href="/#home"
           className="brand brand-official"
           aria-label="Eternal NRI Services - Home"
           onClick={closeMenu}
@@ -58,7 +58,7 @@ export function Header() {
 
           <a
             className="mobile-contact"
-            href="#contact"
+            href="/#contact"
             onClick={closeMenu}
           >
             Get in touch
@@ -68,7 +68,7 @@ export function Header() {
         {/* Desktop Contact Button */}
         <a
           className="button button-small header-cta"
-          href="#contact"
+          href="/#contact"
         >
           Get in touch
           <Icon name="arrow" size={17} />
