@@ -11,7 +11,7 @@ export default function Home() {
   return <>
     <MotionEnhancements />
     <Header />
-    <main>
+    <main id="top">
       <section id="home" className="hero hero-refresh">
         <div className="hero-sheen" aria-hidden="true" />
         <div className="container hero-layout">
@@ -85,10 +85,22 @@ export default function Home() {
 
       <section className="intro-strip" aria-label="Our commitment"><div className="container strip-content"><span>YOUR TRUSTED PARTNER IN INDIA</span><span className="strip-separator"/> <span>CONVENIENCE</span><span className="strip-dot">✦</span><span>CARE</span><span className="strip-dot">✦</span><span>TRUST</span></div></section>
 
-      <section id="about" className="section about-section"><div className="container about-grid">
-        <div><div className="eyebrow">01 / ABOUT ETERNAL NRI SERVICES</div><h2>Far from India.<br/><span className="serif-accent">Never far from support.</span></h2></div>
-        <div className="about-copy"><p className="lead">At Eternal NRI Services (ENS), we help Non-Resident Indians manage their important needs in India with convenience, care, and trust.</p><p>From educational documentation and international shopping and shipping to property assistance, banking support, tax filing and other essential services, we aim to make managing your affairs in India simple and hassle-free.</p><p>With our dedicated team and customer-focused approach, we help you stay connected to India — wherever life takes you.</p><a className="text-link" href="#services">Discover how we help <Icon name="arrow" size={19}/></a></div>
-      </div></section>
+      <section id="about" className="section about-section about-preview-section">
+        <div className="container about-preview-grid">
+          <div className="about-preview-copy">
+            <div className="eyebrow">01 / ABOUT ETERNAL NRI SERVICE</div>
+            <h2>Built on experience.<br /><span className="serif-accent">Growing with trust.</span></h2>
+            <p className="about-preview-lead">Eternal NRI Service is an initiative of Eternal Group of India, bringing dependable India-based support closer to NRIs worldwide.</p>
+            <p>Backed by more than 16 years of experience through Eternal Transcripts, our vision now brings educational documentation, property, banking, financial, shopping and shipping coordination together under one roof.</p>
+            <div className="about-preview-proof"><strong>16+ years</strong><span>Of group experience in customer service and documentation support</span></div>
+            <a className="text-link" href="/about">Explore Our Story <Icon name="arrow" size={19} /></a>
+          </div>
+          <a className="about-preview-visual" href="/about" aria-label="Read the Eternal NRI Service story">
+            <Image src="/ens-about-team.webp" width={1672} height={941} alt="Illustration of Eternal NRI Service team coordinating support from India to customers around the world" className="about-preview-image" sizes="(max-width: 860px) 100vw, 560px" />
+            <span className="about-preview-photo-label">One trusted connection to India <span aria-hidden="true">↗</span></span>
+          </a>
+        </div>
+      </section>
 
       <section id="services" className="section services-section"><div className="container">
         <div className="section-heading"><div><div className="eyebrow">02 / WHAT WE DO</div><h2>One trusted partner.<br/><span className="serif-accent">Many ways to help.</span></h2></div><p>Practical, India-based assistance for the everyday and important things that matter to NRIs.</p></div>
