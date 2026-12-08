@@ -481,3 +481,137 @@
     transition: none !important;
   }
 }
+
+
+/* ==============================================================
+   ABOUT ETERNAL NRI SERVICE — dedicated page and homepage preview
+   Uses existing DM Sans / Georgia typography, navy and gold palette.
+   ============================================================== */
+.about-preview-section{background:#fff}
+.about-preview-grid{display:grid;grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr);align-items:center;gap:65px}
+.about-preview-copy h2{font-size:clamp(39px,4vw,58px);line-height:1.16}
+.about-preview-copy p{font-size:14px;line-height:1.88;color:#5f7082;margin:16px 0 0}
+.about-preview-copy .about-preview-lead{font-size:17px;line-height:1.72;color:#284153;font-weight:500;margin-top:25px}
+.about-preview-proof{display:flex;align-items:center;gap:15px;margin:25px 0 14px;border-left:3px solid #c9ab77;padding:12px 18px;background:#faf7f0}
+.about-preview-proof strong{font-size:25px;color:#102b43;white-space:nowrap}
+.about-preview-proof span{font-size:12px;line-height:1.6;color:#637384}
+.about-preview-copy .text-link{margin-top:12px}
+.about-preview-visual{position:relative;display:block;overflow:hidden;border-radius:17px;border:1px solid #e6e1d9;background:#eff1f0;box-shadow:0 17px 45px rgba(19,42,61,.1)}
+.about-preview-image{display:block;width:100%;height:auto;object-fit:contain}
+.about-preview-photo-label{position:absolute;bottom:17px;left:19px;right:19px;border:1px solid rgba(239,220,184,.28);border-radius:8px;background:rgba(8,26,43,.88);padding:14px 16px;color:#f7e6c8;font-size:12px;line-height:1.5;font-weight:700;display:flex;align-items:center;justify-content:space-between;gap:10px}
+.about-preview-photo-label span{font-size:19px}
+
+/* About-page hero */
+.about-page-hero{padding:77px 0 84px;background:linear-gradient(140deg,#122c45 0%,#071b2e 100%);color:white;overflow:hidden;position:relative}
+.about-page-hero:before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 75% 26%,rgba(226,189,123,.12),transparent 55%);pointer-events:none}
+.about-page-hero .container{position:relative}
+.about-page-intro{max-width:900px;text-align:center;margin:0 auto 42px}
+.about-page-intro .eyebrow{margin-bottom:19px}
+.about-page-intro h1{font:400 clamp(45px,6.2vw,83px)/1.12 Georgia,'DM Serif Display',serif;letter-spacing:-.046em;margin:0}
+.about-page-intro h1 em{font-style:italic;color:#e4c490}
+.about-page-intro p{font-size:clamp(14px,1.4vw,17px);line-height:1.78;color:#c5d2dd;max-width:650px;margin:23px auto}
+.about-page-hero-link{display:inline-flex;align-items:center;gap:12px;font-size:13px;font-weight:700;color:#f3d7a5;border-bottom:1px solid rgba(243,215,165,.6);padding-bottom:8px}
+.about-page-hero-link:hover{color:white}
+.about-photo-wrap{position:relative;overflow:hidden;border-radius:16px;border:1px solid rgba(234,205,152,.25);background:#102439;box-shadow:0 23px 65px rgba(1,10,21,.35)}
+.about-photo{display:block;width:100%;height:auto;object-fit:cover}
+.about-photo-caption{position:absolute;right:22px;bottom:22px;padding:13px 18px;border-radius:8px;background:rgba(12,34,52,.88);color:#f6dfb5;font-size:13px;font-weight:700;box-shadow:0 6px 25px rgba(0,0,0,.14)}
+
+/* Company narrative */
+.about-story-section{background:#fff}
+.about-story-layout{display:grid;grid-template-columns:minmax(0,.83fr) minmax(0,1.17fr);gap:90px}
+.about-story-side h2{font:400 clamp(38px,4vw,58px)/1.16 Georgia,'DM Serif Display',serif;letter-spacing:-.04em;margin:0}
+.about-story-stat{display:flex;flex-direction:column;gap:7px;max-width:280px;border-top:1px solid #e1dacd;margin-top:34px;padding-top:20px}
+.about-story-stat strong{font-size:49px;color:#b08b51;font-weight:700;letter-spacing:-.06em}
+.about-story-stat span{font-size:12px;line-height:1.7;color:#697a87}
+.about-story-body p{font-size:14px;line-height:1.94;color:#5f7080;margin:0 0 16px}
+.about-story-body .about-story-lead{font-size:18px;line-height:1.78;color:#21394b;font-weight:500}
+.about-story-promise{margin:30px 0 0;padding:22px 27px;border-left:3px solid #be985c;background:#f7f4ee;color:#294256;font:italic 21px/1.55 Georgia,'DM Serif Display',serif}
+
+/* Journey and values */
+.about-journey-section{background:#f8f7f3}
+.about-section-head{display:flex;justify-content:space-between;align-items:end;gap:40px;margin-bottom:45px}
+.about-section-head>div{min-width:0}
+.about-section-head .eyebrow{margin-bottom:17px}
+.about-section-head h2{font:400 clamp(36px,4vw,58px)/1.17 Georgia,'DM Serif Display',serif;letter-spacing:-.04em;margin:0}
+.about-section-head>p{max-width:325px;font-size:14px;line-height:1.85;color:#637484;margin:0 0 3px}
+.about-journey-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));list-style:none;padding:0;margin:0;gap:15px}
+.about-journey-card{position:relative;background:#fff;padding:26px 23px 29px;border:1px solid #e9e5dc;min-width:0;transition:border-color .2s ease,box-shadow .2s ease}
+.about-journey-number{display:block;color:#b08b57;font-size:26px;letter-spacing:-.03em;font-weight:700;margin-bottom:18px}
+.about-journey-line{display:block;width:54px;height:2px;background:#c6a473;margin-bottom:22px}
+.about-journey-card h3{font-size:17px;line-height:1.38;color:#1c3447;margin:0 0 12px}
+.about-journey-card p{font-size:12.5px;line-height:1.82;color:#647483;margin:0}
+.about-journey-card:hover{border-color:#c9ae82;box-shadow:0 12px 28px rgba(17,42,62,.07)}
+
+/* Purpose */
+.about-purpose-section{background:linear-gradient(120deg,#102c46,#091d31);color:#fff}
+.about-purpose-section .eyebrow{margin-bottom:18px}
+.about-purpose-section h2{font:400 clamp(36px,4.1vw,57px)/1.2 Georgia,'DM Serif Display',serif;letter-spacing:-.04em;margin:0 0 35px}
+.about-purpose-section h2 .serif-accent{color:#e2c08a}
+.about-purpose-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.about-purpose-card{border:1px solid rgba(231,203,153,.26);padding:39px 36px;background:rgba(255,255,255,.045);min-height:250px}
+.about-purpose-label{font-size:11px;letter-spacing:.2em;font-weight:700;color:#e9c58d}
+.about-purpose-card h3{font:400 27px/1.3 Georgia,'DM Serif Display',serif;color:#fff;margin:20px 0 15px}
+.about-purpose-card p{font-size:14px;line-height:1.9;color:#c6d4df;margin:0}
+
+/* Values */
+.about-values-section{background:#fff}
+.about-values-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.about-value-card{min-width:0;position:relative;padding:30px 28px 34px;background:#faf9f6;border:1px solid #e8e5dd;transition:box-shadow .2s,border-color .2s}
+.about-value-number{font-size:11px;letter-spacing:.1em;color:#9e804f;font-weight:700}
+.about-value-symbol{display:grid;place-items:center;width:48px;height:48px;background:#ede5d8;color:#947346;margin:23px 0;border-radius:50%}
+.about-value-card h3{font-size:19px;color:#1e394e;margin:0 0 11px;letter-spacing:-.02em}
+.about-value-card p{font-size:13px;color:#657584;line-height:1.85;margin:0}
+.about-value-card:hover{border-color:#cab185;box-shadow:0 12px 25px rgba(15,37,52,.06)}
+
+/* About CTA */
+.about-page-cta{background:#0b1b2d;color:#fff;border-top:1px solid #3c4857;padding:75px 0}
+.about-page-cta-inner{display:flex;justify-content:space-between;align-items:center;gap:40px}
+.about-page-cta h2{font:400 clamp(38px,4.6vw,58px)/1.17 Georgia,'DM Serif Display',serif;letter-spacing:-.04em;margin:0 0 15px}
+.about-page-cta h2 em{font-style:italic;color:#e1c08b}
+.about-page-cta p{color:#b9cbd9;font-size:14px;line-height:1.7;margin:0}
+.about-page-cta-actions{display:flex;flex-direction:column;align-items:flex-start;gap:22px;flex-shrink:0}
+.about-page-cta-secondary{color:#e2c08b;font-size:13px;font-weight:700;border-bottom:1px solid #9c8058;padding-bottom:6px}
+
+@media(max-width:1100px){
+ .about-preview-grid{gap:34px}
+ .about-story-layout{gap:55px}
+ .about-journey-card{padding:23px 18px}
+ .about-journey-card h3{font-size:16px}
+}
+@media(max-width:860px){
+ .about-preview-grid,.about-story-layout{grid-template-columns:1fr;gap:35px}
+ .about-preview-visual{max-width:700px}
+ .about-page-hero{padding:60px 0 70px}
+ .about-page-intro{margin-bottom:32px}
+ .about-section-head{align-items:flex-start;flex-direction:column;gap:18px}
+ .about-section-head>p{max-width:600px}
+ .about-journey-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .about-values-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .about-page-cta-inner{flex-direction:column;align-items:flex-start}
+ .about-purpose-card{padding:30px}
+}
+@media(max-width:580px){
+ .about-preview-copy h2{font-size:40px}
+ .about-preview-proof{align-items:flex-start;flex-direction:column;gap:5px}
+ .about-page-hero{padding:49px 0 58px}
+ .about-page-intro h1{font-size:clamp(40px,11vw,54px)}
+ .about-page-intro p{font-size:14px}
+ .about-photo-caption{right:10px;left:10px;bottom:10px;text-align:center;padding:9px;font-size:11px}
+ .about-story-body .about-story-lead{font-size:16px}
+ .about-story-promise{font-size:18px}
+ .about-journey-grid,.about-purpose-grid,.about-values-grid{grid-template-columns:1fr}
+ .about-journey-card{padding:25px}
+ .about-value-card{padding:25px}
+ .about-page-cta{padding:58px 0}
+}
+@media(prefers-reduced-motion:no-preference){
+ .about-page-intro h1{animation:ens-hero-appear .8s .08s both}
+ .about-page-intro>p{animation:ens-hero-appear .85s .16s both}
+ .about-page-intro .about-page-hero-link{animation:ens-hero-appear .85s .24s both}
+ .about-journey-card:hover .about-journey-line{width:85px;transition:width .35s ease}
+ .about-preview-visual:hover .about-preview-photo-label{background:rgba(8,26,43,.97)}
+}
+@media(prefers-reduced-motion:reduce){
+ .about-page-intro h1,.about-page-intro>p,.about-page-hero-link{animation:none!important}
+ .about-journey-card,.about-preview-visual,.about-value-card{transition:none!important}
+}
