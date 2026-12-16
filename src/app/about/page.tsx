@@ -164,7 +164,7 @@ export default function AboutPage() {
             </div>
             <div className="about-page-cta-actions">
               <a className="button button-gold" href="/#contact">Contact Our Team <Icon name="arrow" size={18} /></a>
-              <a className="about-page-cta-secondary" href="/#services">Explore Services ↗</a>
+              <a className="about-page-cta-secondary" href="/services">Explore Services ↗</a>
             </div>
           </div>
         </section>
