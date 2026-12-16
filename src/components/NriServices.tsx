@@ -136,7 +136,7 @@ export function ServiceDetail({ service }: { service: NriService }) {
             </div>
             <div className="ens-svc-detail-checklist">
               <div className="eyebrow">HOW WE CAN HELP</div>
-              <h2 id="ens-svc-help-title">{service.flow ? "Our assistance may include" : (service.slug === "educational-documentation" || service.slug === "shopping-international-shipping" ? "Our services include" : "Our assistance may include")}</h2>
+              <h2 id="ens-svc-help-title">{service.slug === "educational-documentation" || service.slug === "shopping-international-shipping" ? "Our services include" : service.slug === "tax-filing-taxation" ? "Our support may include" : "Our assistance may include"}</h2>
               <ul>{service.items.map(item=><li key={item}><span className="ens-svc-check-icon"><Icon name="check" size={17}/></span><span>{item}</span></li>)}</ul>
             </div>
             {service.supportText && <p className="ens-svc-detail-support">{service.supportText}</p>}
