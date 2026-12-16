@@ -87,7 +87,7 @@ export function ServicesOverview() {
                 <span className="ens-svc-card-index">{service.number} / 08</span>
                 <h3>{service.title}</h3>
                 <p>{service.tagline}</p>
-                <ul>{service.items.slice(0,3).map(item=><li key={item}>{item.replace(/\\.$/, "")}</li>)}</ul>
+                <ul>{service.items.slice(0,3).map(item=><li key={item}>{item}</li>)}</ul>
                 <a href={`/services/${service.slug}`}>Explore Services <Icon name="arrow" size={17}/></a>
               </article>
             ))}
@@ -109,7 +109,7 @@ export function ServicesOverview() {
 }
 
 export function ServiceDetail({ service }: { service: NriService }) {
-  const next = nriServices[(Number(service.number) % nriServices.length)];
+  const next = nriServices[Number(service.number) % nriServices.length] ?? nriServices[0];
   return (
     <>
       <section className="ens-svc-detail-hero">
