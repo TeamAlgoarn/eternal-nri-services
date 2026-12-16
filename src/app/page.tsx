@@ -5,7 +5,8 @@ import { Footer } from "@/components/Footer";
 import { ContactSection } from "@/components/ContactSection";
 import { Globe } from "@/components/Globe";
 import { Icon } from "@/components/Icons";
-import { reasons, services, site } from "@/lib/site";
+import { services } from "@/lib/site";
+import { WhyChoosePreview } from "@/components/WhyChooseUs";
 
 export default function Home() {
   return <>
@@ -112,10 +113,7 @@ export default function Home() {
         <p className="services-note">Services involving banking, taxation, immigration or legal matters are assistance and coordination services, with qualified professionals involved where required.</p>
       </div></section>
 
-      <section id="why-us" className="section why-section"><div className="container why-grid">
-        <div><div className="eyebrow eyebrow-light">03 / THE ENS DIFFERENCE</div><h2>India feels closer<br/><span className="serif-accent">with the right support.</span></h2><p>Our purpose is simple: make it easier to manage your India-related needs while you build your life abroad.</p></div>
-        <div className="reasons-list">{reasons.map((reason, index) => <div key={reason} className="reason-row"><span className="reason-number">0{index + 1}</span><strong>{reason}</strong><span className="reason-check"><Icon name="check" size={19}/></span></div>)}</div>
-      </div></section>
+      <WhyChoosePreview />
 
       <ContactSection />
     </main>
