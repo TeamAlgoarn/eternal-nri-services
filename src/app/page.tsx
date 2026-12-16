@@ -5,7 +5,7 @@ import { Footer } from "@/components/Footer";
 import { ContactSection } from "@/components/ContactSection";
 import { Globe } from "@/components/Globe";
 import { Icon } from "@/components/Icons";
-import { services } from "@/lib/site";
+import { ServicesHomePreview } from "@/components/NriServices";
 import { WhyChoosePreview } from "@/components/WhyChooseUs";
 
 export default function Home() {
@@ -103,15 +103,7 @@ export default function Home() {
         </div>
       </section>
 
-      <section id="services" className="section services-section"><div className="container">
-        <div className="section-heading"><div><div className="eyebrow">02 / WHAT WE DO</div><h2>One trusted partner.<br/><span className="serif-accent">Many ways to help.</span></h2></div><p>Practical, India-based assistance for the everyday and important things that matter to NRIs.</p></div>
-        <div className="services-grid">{services.map(service => <article key={service.id} className="service-card">
-          <div className="service-card-top"><span className="service-icon"><Icon name={service.icon} size={26}/></span><span className="service-number">{service.number} / 07</span></div>
-          <h3>{service.title}</h3><p className="service-intro">{service.intro}</p>
-          <ul>{service.items.map(item => <li key={item}>{item}</li>)}</ul>
-        </article>)}</div>
-        <p className="services-note">Services involving banking, taxation, immigration or legal matters are assistance and coordination services, with qualified professionals involved where required.</p>
-      </div></section>
+      <ServicesHomePreview />
 
       <WhyChoosePreview />
 

@@ -108,7 +108,7 @@ export default function WhyChooseUsPage() {
               <h3>How can we help you in India?</h3>
               <p>Share your requirements with our team, and we'll help you understand the next steps.</p>
               <a className="button button-gold" href="/#contact">Contact Us <Icon name="arrow" size={18}/></a>
-              <a className="why-promise-secondary" href="/#services">Explore Our Services ↗</a>
+              <a className="why-promise-secondary" href="/services">Explore Our Services ↗</a>
             </div>
           </div>
         </section>
