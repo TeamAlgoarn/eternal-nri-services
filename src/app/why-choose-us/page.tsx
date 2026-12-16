@@ -5,6 +5,7 @@ import { Footer } from "@/components/Footer";
 import { MotionEnhancements } from "@/components/MotionEnhancements";
 import { Icon } from "@/components/Icons";
 import { WhyBenefitCard } from "@/components/WhyChooseUs";
+import { WhyServiceNetwork, WhyCoordinationFlow } from "@/components/WhyServiceFlows";
 import { whyBenefits, whyPromise } from "@/lib/why-choose-us";
 
 export const metadata: Metadata = {
@@ -56,6 +57,8 @@ export default function WhyChooseUsPage() {
           </div>
         </section>
 
+        <WhyServiceNetwork />
+
         <section id="why-reasons" className="section why-reasons-section" aria-labelledby="why-reasons-heading">
           <div className="container">
             <div className="why-reasons-heading">
@@ -72,6 +75,8 @@ export default function WhyChooseUsPage() {
             </div>
           </div>
         </section>
+
+        <WhyCoordinationFlow />
 
         <section className="why-visual-band" aria-label="Our connection to India">
           <div className="container why-visual-band-inner">
