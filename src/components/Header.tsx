@@ -8,7 +8,7 @@ import { Icon } from "@/components/Icons";
 const navigation = [
   { label: "Home", href: "/#home" },
   { label: "About Us", href: "/about" },
-  { label: "Our Services", href: "/#services" },
+  { label: "Our Services", href: "/services" },
   { label: "Why Choose Us", href: "/why-choose-us" },
 ];
 
