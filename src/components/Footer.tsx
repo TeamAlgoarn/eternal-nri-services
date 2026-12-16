@@ -1,20 +1,11 @@
+import { nriServices } from "@/lib/nri-services";
 import Image from "next/image";
 
-const serviceLinks = [
-  "Educational Documentation",
-  "Property Management Assistance",
-  "Shopping & International Shipping",
-  "Banking & Financial Assistance",
-  "NRI Loan Assistance",
-  "Tax Filing Assistance",
-  "Immigration & Credential Evaluation",
-  "Legal Documentation Assistance",
-];
 const quickLinks = [
   { label: "Home", href: "/#home" },
   { label: "About Us", href: "/about" },
   { label: "Why Choose Us", href: "/why-choose-us" },
-  { label: "Our Services", href: "/#services" },
+  { label: "Our Services", href: "/services" },
   { label: "Contact Us", href: "/#contact" },
 ];
 
@@ -30,7 +21,7 @@ export function Footer() {
         </div>
         <div className="footer-column">
           <h2>Our Services</h2>
-          <ul>{serviceLinks.map(label => <li key={label}><a href="/#services">{label}</a></li>)}</ul>
+          <ul>{nriServices.map(service => <li key={service.slug}><a href={`/services/${service.slug}`}>{service.title}</a></li>)}</ul>
         </div>
         <nav className="footer-column" aria-label="Footer navigation">
           <h2>Quick Links</h2>
