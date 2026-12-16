@@ -13,7 +13,7 @@ const serviceLinks = [
 const quickLinks = [
   { label: "Home", href: "/#home" },
   { label: "About Us", href: "/about" },
-  { label: "Why Choose Us", href: "/#why-us" },
+  { label: "Why Choose Us", href: "/why-choose-us" },
   { label: "Our Services", href: "/#services" },
   { label: "Contact Us", href: "/#contact" },
 ];
