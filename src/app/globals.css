@@ -615,3 +615,169 @@
  .about-page-intro h1,.about-page-intro>p,.about-page-hero-link{animation:none!important}
  .about-journey-card,.about-preview-visual,.about-value-card{transition:none!important}
 }
+
+
+/* ===============================================================
+   WHY CHOOSE ETERNAL NRI SERVICE — full page + homepage preview
+   Design system: existing navy/gold palette, DM Sans & serif display.
+   =============================================================== */
+
+/* Homepage: the strongest four reasons, a concise bridge to the full story. */
+.why-preview-section{position:relative;overflow:hidden;background:linear-gradient(120deg,#102b45 0%,#0a1e31 100%)}
+.why-preview-section:before{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at 12% 85%,rgba(203,167,102,.10),transparent 53%)}
+.why-preview-grid{position:relative;display:grid;grid-template-columns:minmax(0,.87fr) minmax(0,1.13fr);align-items:center;gap:65px}
+.why-preview-intro h2{font:400 clamp(39px,4.3vw,59px)/1.15 Georgia,'DM Serif Display',serif;letter-spacing:-.04em;margin:0;color:#fff}
+.why-preview-intro h2 .serif-accent{color:#e5c38c}
+.why-preview-intro>p{font-size:15px;line-height:1.85;color:#c3d1db;max-width:490px;margin:24px 0}
+.why-preview-highlight{display:flex;align-items:center;gap:17px;max-width:445px;padding:15px 18px;border:1px solid rgba(227,196,142,.23);background:rgba(255,255,255,.04);border-radius:9px}
+.why-preview-highlight-number{white-space:nowrap;letter-spacing:-.06em;color:#e8c997;font-size:38px;font-weight:700;line-height:1}
+.why-preview-highlight-number span{font-size:24px}
+.why-preview-highlight>span:last-child{font-size:12px;line-height:1.65;color:#bfd0da}
+.why-preview-link{display:inline-flex;align-items:center;gap:15px;margin-top:31px;padding:14px 18px;border:1px solid #d0ac72;border-radius:4px;background:#d1ac71;color:#16293d;font-size:13px;font-weight:700;transition:background .22s,transform .22s}
+.why-preview-link:hover{background:#e3c694;transform:translateY(-2px)}
+.why-preview-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.why-preview-card{position:relative;min-width:0;display:flex;flex-direction:column;padding:24px 21px 25px;min-height:236px;background:rgba(248,248,245,.96);border:1px solid rgba(219,211,197,.42);border-radius:12px;transition:transform .22s,border-color .22s,box-shadow .22s}
+.why-preview-card:nth-child(2){background:#f7eee1}
+.why-preview-card:nth-child(3){background:#e9eef0}
+.why-preview-card:nth-child(4){background:#f5f2ea}
+.why-preview-card:hover{transform:translateY(-4px);border-color:#e6c28e;box-shadow:0 17px 38px rgba(0,7,15,.2)}
+.why-preview-card-header{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;margin-bottom:22px}
+.why-preview-card-icon{display:grid;place-items:center;width:54px;height:54px;background:#e8ddc9;color:#907045;border-radius:14px}
+.why-preview-card-number{font-size:10px;letter-spacing:.12em;color:#8c806b;font-weight:700}
+.why-preview-card h3{margin:0 24px 9px 0;font-size:17px;line-height:1.37;letter-spacing:-.025em;color:#172d40;font-weight:700}
+.why-preview-card p{font-size:12px;line-height:1.7;color:#647483;margin:0}
+.why-preview-card-arrow{position:absolute;right:20px;bottom:16px;font-size:19px;color:#a4814d}
+
+/* Hero / approved local image */
+.why-page-hero{position:relative;overflow:hidden;background:linear-gradient(135deg,#142e48,#081b2e 93%);color:#fff;padding:85px 0 90px}
+.why-page-hero:before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 76% 25%,rgba(205,171,112,.13),transparent 45%);pointer-events:none}
+.why-page-hero-grid{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.02fr);gap:53px;align-items:center}
+.why-page-intro h1{margin:0 0 25px;font:400 clamp(44px,4.5vw,69px)/1.12 Georgia,'DM Serif Display',serif;letter-spacing:-.045em}
+.why-page-intro h1 em{color:#edce98;font-style:italic}
+.why-page-intro>p{max-width:570px;font-size:14px;line-height:1.85;color:#c5d2de;margin:0 0 14px}
+.why-page-intro .why-page-intro-lead{font-size:16px;line-height:1.83;color:#f0ebdf}
+.why-page-hero-actions{display:flex;gap:22px;align-items:center;flex-wrap:wrap;margin-top:31px}
+.why-page-hero-secondary{color:#e6c999;font-size:13px;font-weight:700;text-decoration:underline;text-underline-offset:6px}
+.why-page-hero-secondary:hover{color:white}
+.why-page-photo-wrap{position:relative;background:#142b3e;border-radius:17px;overflow:hidden;border:1px solid rgba(228,190,124,.3);box-shadow:0 23px 53px rgba(1,11,22,.3)}
+.why-page-photo{width:100%;height:auto;display:block;object-fit:contain}
+.why-page-photo-label{position:absolute;bottom:18px;left:18px;right:18px;display:flex;align-items:center;gap:11px;padding:14px 16px;border-radius:9px;background:rgba(8,26,43,.87);backdrop-filter:blur(3px);font-size:12px;line-height:1.45;font-weight:700;color:#f4dfbd}
+.why-page-photo-dot{width:9px;height:9px;flex-shrink:0;border-radius:50%;background:#b7dbbd;box-shadow:0 0 0 5px rgba(183,219,189,.12)}
+
+/* Factual trust ribbon */
+.why-trust-strip{background:#f3eee3;padding:25px 0;border-bottom:1px solid #e6ddcd}
+.why-trust-items{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.why-trust-items>div{display:flex;flex-direction:column;gap:5px;padding:2px 22px;border-left:2px solid #bea072}
+.why-trust-items strong{font-size:17px;color:#19354b;line-height:1.3}
+.why-trust-items span{font-size:12px;color:#677684;line-height:1.5}
+
+/* Eight complete reasons with original line art icons */
+.why-reasons-section{background:#faf9f6}
+.why-reasons-heading{display:flex;align-items:end;justify-content:space-between;gap:40px;margin-bottom:38px}
+.why-reasons-heading>div{min-width:0}
+.why-reasons-heading .eyebrow{margin-bottom:17px}
+.why-reasons-heading h2{font:400 clamp(37px,4vw,56px)/1.17 Georgia,'DM Serif Display',serif;letter-spacing:-.04em;margin:0}
+.why-reasons-heading>p{max-width:330px;margin:0 0 4px;color:#637484;font-size:14px;line-height:1.85}
+.why-benefits-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.why-benefit-card{min-width:0;display:grid;grid-template-columns:100px minmax(0,1fr);gap:18px;background:#fff;border:1px solid #e7e3dc;border-radius:13px;padding:32px 28px;position:relative;transition:border-color .24s ease,box-shadow .24s ease}
+.why-benefit-card:nth-child(4n + 2){background:#f7f2e9}
+.why-benefit-card:nth-child(4n + 3){background:#f1f5f4}
+.why-benefit-card:hover{border-color:#c7a879;box-shadow:0 15px 30px rgba(19,43,59,.065)}
+.why-benefit-top{display:flex;flex-direction:column;gap:14px;align-items:flex-start}
+.why-benefit-icon{width:76px;height:76px;display:grid;place-items:center;border-radius:20px;background:#edf0e9;color:#997343}
+.why-benefit-card:nth-child(4n + 3) .why-benefit-icon{background:#deebed;color:#486c7d}
+.why-benefit-card:nth-child(4n + 2) .why-benefit-icon{background:#ece0ca}
+.why-benefit-number{font-size:11px;letter-spacing:.14em;color:#ab925f;font-weight:700}
+.why-benefit-copy{min-width:0}
+.why-benefit-label{display:inline-block;font-size:10px;letter-spacing:.13em;text-transform:uppercase;font-weight:700;color:#a47c47;margin-bottom:12px}
+.why-benefit-card h3{font-size:20px;line-height:1.35;letter-spacing:-.025em;margin:0 0 14px;color:#193348}
+.why-benefit-card p{font-size:13px;line-height:1.84;color:#637381;margin:0;max-width:440px}
+
+/* Approved family visual rather than unrelated stock photos */
+.why-visual-band{padding:80px 0;background:#fff}
+.why-visual-band-inner{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.9fr);gap:58px;align-items:center}
+.why-visual-image-wrap{overflow:hidden;border:1px solid #e8e3db;border-radius:15px;background:#f5f6f5;box-shadow:0 15px 43px rgba(29,51,61,.08)}
+.why-visual-image{display:block;width:100%;height:auto;object-fit:contain}
+.why-visual-band-copy h2{font:400 clamp(36px,3.7vw,53px)/1.2 Georgia,'DM Serif Display',serif;letter-spacing:-.043em;margin:0 0 20px}
+.why-visual-band-copy p{font-size:14px;line-height:1.9;color:#5d7282;margin:0 0 15px}
+.why-visual-band-copy .text-link{margin-top:15px}
+
+/* Promise & conversion */
+.why-promise-section{background:linear-gradient(115deg,#102a43,#091d31);color:white;padding:85px 0}
+.why-promise-grid{display:grid;grid-template-columns:minmax(0,1.18fr) minmax(0,.82fr);gap:76px;align-items:center}
+.why-promise-copy h2{font:400 clamp(36px,4.3vw,59px)/1.22 Georgia,'DM Serif Display',serif;letter-spacing:-.04em;margin:0 0 23px}
+.why-promise-copy h2 em{font-style:italic;color:#e6c796}
+.why-promise-copy p{font-size:16px;line-height:1.85;color:#cbd6de;margin:0;max-width:600px}
+.why-promise-rule{width:100px;height:2px;background:#c49d68;margin:30px 0 20px}
+.why-promise-signature{font:italic 22px Georgia,serif;color:#e9d2a8}
+.why-promise-action{background:rgba(255,255,255,.06);border:1px solid rgba(231,203,153,.25);padding:33px 31px;border-radius:13px}
+.why-promise-action-icon{color:#e0ba7e;font-size:36px;line-height:1}
+.why-promise-action h3{font:400 28px/1.35 Georgia,serif;margin:16px 0 11px}
+.why-promise-action p{font-size:13px;line-height:1.85;color:#c2d0dc;margin:0 0 23px}
+.why-promise-secondary{display:inline-flex;margin-top:21px;font-size:13px;font-weight:700;text-decoration:underline;text-underline-offset:5px;color:#edcf9a}
+
+/* Responsive without horizontal scrolling or cramped text */
+@media(max-width:1100px){
+ .why-preview-grid{gap:35px}
+ .why-benefit-card{grid-template-columns:76px minmax(0,1fr);gap:15px;padding:27px 23px}
+ .why-benefit-icon{width:67px;height:67px}
+ .why-page-hero-grid{gap:34px}
+ .why-visual-band-inner{gap:35px}
+ .why-promise-grid{gap:45px}
+}
+@media(max-width:860px){
+ .why-preview-grid,.why-page-hero-grid,.why-visual-band-inner,.why-promise-grid{grid-template-columns:1fr}
+ .why-preview-grid{gap:35px}
+ .why-preview-intro>p{max-width:680px}
+ .why-page-hero{padding:65px 0}
+ .why-page-intro{max-width:760px}
+ .why-page-photo-wrap{max-width:720px}
+ .why-reasons-heading{flex-direction:column;align-items:flex-start;gap:18px}
+ .why-reasons-heading>p{max-width:650px}
+ .why-benefits-grid{grid-template-columns:1fr}
+ .why-benefit-card{grid-template-columns:95px minmax(0,1fr)}
+ .why-trust-items{gap:10px}
+ .why-trust-items>div{padding:1px 12px}
+ .why-visual-band{padding:68px 0}
+ .why-visual-image-wrap{max-width:680px}
+ .why-promise-grid{gap:35px}
+ .why-promise-action{max-width:650px}
+}
+@media(max-width:580px){
+ .why-preview-section{padding:68px 0}
+ .why-preview-intro h2{font-size:clamp(36px,9vw,45px)}
+ .why-preview-cards{gap:10px}
+ .why-preview-card{min-height:244px;padding:17px 14px 20px}
+ .why-preview-card-icon{width:45px;height:45px;border-radius:12px}
+ .why-preview-card h3{font-size:14px;margin-right:8px}
+ .why-preview-card p{font-size:11.5px}
+ .why-preview-card-number{font-size:9px}
+ .why-page-hero{padding:53px 0}
+ .why-page-intro h1{font-size:clamp(41px,10vw,53px)}
+ .why-page-intro .why-page-intro-lead{font-size:15px}
+ .why-page-photo-label{left:10px;right:10px;bottom:10px;font-size:11px;padding:11px}
+ .why-trust-items{grid-template-columns:1fr;gap:13px}
+ .why-trust-items>div{padding:3px 14px}
+ .why-reasons-heading h2{font-size:clamp(35px,9vw,44px)}
+ .why-benefit-card{grid-template-columns:1fr;gap:17px;padding:26px 22px}
+ .why-benefit-top{flex-direction:row;justify-content:space-between;align-items:center}
+ .why-benefit-icon{width:67px;height:67px}
+ .why-benefit-card h3{font-size:19px}
+ .why-visual-band-copy h2{font-size:37px}
+ .why-promise-section{padding:65px 0}
+ .why-promise-copy h2{font-size:38px}
+ .why-promise-action{padding:28px 22px}
+}
+@media(prefers-reduced-motion:no-preference){
+ .why-page-intro h1{animation:ens-hero-appear .85s .08s both}
+ .why-page-intro>p{animation:ens-hero-appear .86s .2s both}
+ .why-page-photo-wrap{animation:ens-globe-appear 1s .13s both}
+ .why-benefit-card:hover .why-benefit-icon{transform:translateY(-3px)}
+ .why-benefit-icon{transition:transform .25s ease}
+ .why-preview-card:hover .why-preview-card-icon{transform:translateY(-3px)}
+ .why-preview-card-icon{transition:transform .25s ease}
+}
+@media(prefers-reduced-motion:reduce){
+ .why-page-intro h1,.why-page-intro>p,.why-page-photo-wrap,.why-benefit-icon,.why-preview-card-icon{animation:none!important;transition:none!important}
+ .why-preview-link,.why-preview-card,.why-benefit-card{transition:none!important}
+}
