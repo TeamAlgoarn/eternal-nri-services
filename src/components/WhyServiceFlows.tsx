@@ -1,11 +1,12 @@
 import { WhyIcon } from "@/components/WhyChooseUs";
 import type { WhyIconName } from "@/lib/why-choose-us";
+import { Icon } from "@/components/Icons";
 
-const destinations: Array<{ icon: WhyIconName; label: string }> = [
-  { icon: "experience", label: "Educational documentation" },
-  { icon: "coordination", label: "Property & local services" },
-  { icon: "transparency", label: "Banking, loans & tax coordination" },
-  { icon: "services", label: "Shopping & international shipping" },
+const destinations: Array<{ icon: "graduation" | "home" | "bank" | "package"; label: string }> = [
+  { icon: "graduation", label: "Educational documentation" },
+  { icon: "home", label: "Property & local services" },
+  { icon: "bank", label: "Banking, loans & tax coordination" },
+  { icon: "package", label: "Shopping & international shipping" },
 ];
 
 const steps: Array<{ number: string; icon: WhyIconName; heading: string; description: string }> = [
@@ -64,7 +65,7 @@ export function WhyServiceNetwork() {
           <div className="why-network-channels">
             {destinations.map((destination) => (
               <div className="why-network-channel" key={destination.label}>
-                <span className="why-network-channel-icon"><WhyIcon name={destination.icon} size={23}/></span>
+                <span className="why-network-channel-icon"><Icon name={destination.icon} size={25}/></span>
                 <strong>{destination.label}</strong>
               </div>
             ))}
